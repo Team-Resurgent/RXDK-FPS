@@ -9,7 +9,7 @@
 // Desc: Simple thread process to display message every 5 seconds
 //-----------------------------------------------------------------------------
 
-static void Process(PKSTART_ROUTINE StartRoutine, PVOID StartContext)
+static void NTAPI Process(PKSTART_ROUTINE StartRoutine, PVOID StartContext)
 {
     unsigned char* FrameBuffer = (unsigned char*)StartContext;
     while (true)
@@ -24,7 +24,7 @@ static void Process(PKSTART_ROUTINE StartRoutine, PVOID StartContext)
 // Desc: The Plugin's entry point
 //-----------------------------------------------------------------------------
 
-void NTAPI DxtEntry(PULONG pfUnload)
+extern "C" void NTAPI DxtEntry(PULONG pfUnload)
 {
     OutputDebugStringA("DxtEntry: Creating Thread\n");
 

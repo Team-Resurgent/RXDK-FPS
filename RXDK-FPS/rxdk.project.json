@@ -1,0 +1,25 @@
+{
+  "name": "RXDK-FPS",
+  "type": "dxt",
+  "sources": [
+    "FPS.cpp",
+    "Main.cpp"
+  ],
+  "defines": [
+    "XBOX",
+    "_XBOX"
+  ],
+  "defaultConfiguration": "Release",
+  "configurations": {
+    "Debug": {
+      "configuration": "debug",
+      "libraries": ["libxapid.lib", "libxbdmd.lib", "libcd.lib", "libcppd.lib", "libkerneld.lib", "libcompatd.lib"],
+      "outputDir": "out/Debug"
+    },
+    "Release": {
+      "configuration": "release",
+      "libraries": ["libxapi.lib", "libxbdm.lib", "libc.lib", "libcpp.lib", "libkernel.lib", "libcompat.lib"],
+      "outputDir": "out/Release"
+    }
+  }
+}

@@ -3,7 +3,7 @@
 #include "Undocumented.h"
 
 #include <xtl.h>
-#include "font.h"
+#include "Font.h"
 #include <xbdm.h>
 #include <stdio.h>
 #include <stdint.h>
