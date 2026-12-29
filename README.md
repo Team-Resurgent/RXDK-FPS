@@ -11,7 +11,7 @@ Updated to also show memory use...
 
 ## Install
 
-Download `RXDK-FPS.dxt` from the [latest release](https://github.com/Team-Resurgent/RXDK-FPS/releases/latest), copy it to `E:\dxt` on a console running the debug monitor (xbdm), and reboot.
+Download `RXDK-FPS.dxt` from the [latest release](https://github.com/Team-Resurgent/RXDK-FPS/releases/latest), copy it to `E:\devkit\dxt` on a console running the debug monitor (xbdm), and reboot. Xbox Neighborhood shows that folder as `xE:\dxt`.
 
 ## Build
 
